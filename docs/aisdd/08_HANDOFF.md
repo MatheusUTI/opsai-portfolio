@@ -12,4 +12,6 @@ O portfólio já está totalmente robusto, linter em dia, com SEO correto e pron
 4. Rode sempre `npm run build` para garantir que novas atualizações de layout não geraram warnings estranhos de TypeScript.
 5. Para deploys, siga o roteiro explícito contido no `README.md` localizado na raiz do projeto.
 
+## 30/12/2026 — piloto de eficiência de IA
 
+Instruções locais e configuração Graphify preparadas; RTK explícito e princípios Ponytail sem hooks. Consulte [AI_TOOLING.md](AI_TOOLING.md). Instalação, geração de grafo e benchmark ainda não executados. Nenhuma alteração de produto; próxima tarefa funcional e seus gates permanecem os mesmos.
