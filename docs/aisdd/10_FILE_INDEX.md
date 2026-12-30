@@ -42,3 +42,7 @@ Mapeamento estrutural de cada arquivo presente no repositório com sua exata res
 ├── metadata.json                  # Metadados estruturais do applet
 └── README.md                      # Instruções de configuração local e deploy no Cloudflare Pages
 ```
+
+## Ferramentas de desenvolvimento assistido por IA (piloto)
+
+- [AI_TOOLING.md](AI_TOOLING.md) — procedimento opcional Graphify/RTK/Ponytail; `AGENTS.md` registra o uso; `.graphifyignore` e `.graphifyrc` configuram índice local e orçamento. Não altera arquitetura ou tarefas pendentes.
